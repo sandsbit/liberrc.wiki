@@ -63,7 +63,7 @@ std::cout << "min: " << a.min() << std::endl;  // min: 11.17
 std::cout << "max: " << a.max() << std::endl;  // max: 12.83
 ```
 ## Math functions for ErrorValue
-"errc.h" also contains overloaded math functions from ```<cmath>``` header. Most of them accept and return instance of ErrorValue with value and error calculated. You can get more info about this in the library specification.
+"errc.h" also contains overloaded math functions from ```<cmath>``` header. Most of them accept and return instance of ErrorValue with value and error calculated. You can get more info about this in the [library specification](https://github.com/Nekit10/liberrc/wiki/LIbrary-specification).
 Overloaded functions:
 * Trigonometric functions: sin, cos, tan, asin, acos, atan
 * Hyperbolic trigonometric functions: sinh, cosh, tanh, asinh, acosh, atanh
@@ -79,7 +79,7 @@ The library includes code written in C++2a and using concepts, but none of the c
 
 Math functions code including can be turned off by adding ```-D LIBERRC_NOT_ADD_ERRMATH``` to compiler arguments.
 ## Additional links
-* Any questions? See library specification
+* Any questions? See [library specification](https://github.com/Nekit10/liberrc/wiki/LIbrary-specification)
 * Any ideas or proposals? Tell us them [here](https://github.com/Nekit10/liberrc/issues/new?assignees=Nekit10&labels=enhancement&template=feature_request.md&title=)
 * Found any bugs? Report them [here](https://github.com/Nekit10/liberrc/issues/new?assignees=Nekit10&labels=bug&template=bug_report.md&title=)
 * A security problem? Report it [here](https://github.com/Nekit10/liberrc/security/advisories/new)
