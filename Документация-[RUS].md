@@ -63,7 +63,7 @@ std::cout << "min: " << a.min() << std::endl;  // min: 11.17
 std::cout << "max: " << a.max() << std::endl;  // max: 12.83
 ```
 ## Математические функции для ErrorValue
-В errc.h так же перегружены некоторые математические функции из заголовка ```<cmath>```. Большинство из них принимает и возвращает значение типа ErrorValue, автоматически вычисляя значение и погрешность. Подробнее об этих функциях вы можете прочитать в подробной спецификации.
+В errc.h так же перегружены некоторые математические функции из заголовка ```<cmath>```. Большинство из них принимает и возвращает значение типа ErrorValue, автоматически вычисляя значение и погрешность. Подробнее об этих функциях вы можете прочитать в [подробной спецификации](https://github.com/Nekit10/liberrc/wiki/LIbrary-specification).
 Реализованные функции:
 * Тригонометрические функции: sin, cos, tan, asin, acos, atan
 * Гиперболические тригонометрические функции: sinh, cosh, tanh, asinh, acosh, atanh
@@ -79,7 +79,7 @@ std::cout << "max: " << a.max() << std::endl;  // max: 12.83
 
 Включение кода математических функций для ErrorValue может быть отключено с помощью опции компилятора ```-D LIBERRC_NOT_ADD_ERRMATH```
 ## Дополнительные ссылки
-* Что-то осталось не ясным? Изучите детальную спецификацию
+* Что-то осталось не ясным? Изучите [детальную спецификацию](https://github.com/Nekit10/liberrc/wiki/LIbrary-specification)
 * Есть идеи как дополнить библиотеку? Изложите их [здесь](https://github.com/Nekit10/liberrc/issues/new?assignees=Nekit10&labels=enhancement&template=feature_request.md&title=)
 * Нашли ошибку в проекте? Сообщите о ней [тут](https://github.com/Nekit10/liberrc/issues/new?assignees=Nekit10&labels=bug&template=bug_report.md&title=)
 * Нашли уязвимость безопасности в проекте? Сообщите о ней [тут](https://github.com/Nekit10/liberrc/security/advisories/new)
